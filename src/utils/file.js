@@ -3,7 +3,7 @@
 // Unlike images, documents aren't resized — only a size ceiling is enforced
 // so a single large upload can't blow past localStorage's limits.
 
-const MAX_SIZE_MB = 4
+const MAX_SIZE_MB = 30
 
 export function fileToDataURL(file, maxSizeMB = MAX_SIZE_MB) {
   return new Promise((resolve, reject) => {
