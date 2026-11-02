@@ -1,0 +1,89 @@
+:root {
+  --ink: #171a1f;
+  --ink-soft: #565c66;
+  --ink-faint: #90959e;
+  --paper: #f2f3ef;
+  --surface: #ffffff;
+  --surface-alt: #eaece5;
+  --line: #d6d8d0;
+  --line-strong: #b7bab1;
+
+  --accent: #24408f;
+  --accent-deep: #172a63;
+  --accent-bg: #e8ecf7;
+
+  --mark: #a82c1e;
+
+  --good: #1f6b3f;
+  --good-bg: #e5f0e9;
+  --bad: #a82c1e;
+  --bad-bg: #f8e7e4;
+  --wait: #8a5c09;
+  --wait-bg: #f5ecd8;
+
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --radius-sm: 2px;
+  --radius-md: 2px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-mono);
+  color: var(--ink);
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--accent-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
